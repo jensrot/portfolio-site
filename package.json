@@ -15,6 +15,7 @@
     "build": "vite build",
     "serve": "vite preview",
     "og": "node scripts/generate-og.mjs",
+    "sync:api-lines": "node scripts/sync-api-lines.mjs",
     "manual-test-mobile": "npm run dev -- --host",
     "e2e-test:headless": "playwright test",
     "e2e-test:headed": "playwright test --headed",
